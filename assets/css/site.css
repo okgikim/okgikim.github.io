@@ -178,12 +178,12 @@ em,i{font-style:italic}
 .ix:before{font-family:"Font Awesome 5 Free";font-weight:900;font-size:9px;display:inline-flex;align-items:center;justify-content:center;
     align-self:stretch;width:19px;margin-right:6px;color:#fff}
 .ix-ssci{color:#1f3f6e;background:#e9f0fa;border-color:#c9d8ee}
-.ix-ssci:before{content:"\f0ac";background:#1f3f6e}
+.ix-ssci:before{content:"\f02d";background:#1f3f6e}
 .ix-ahci{color:#7a5516;background:#faf1df;border-color:#ead5a8}
 .ix-ahci:before{content:"\f02d";background:#a87a26}
 .ix-kci{color:#22594c;background:#e8f4ef;border-color:#c5e1d6}
-.ix-kci:before{content:"\f0a3";background:#2c6a5c}
+.ix-kci:before{content:"\f02d";background:#2c6a5c}
 .ix-sci,.ix-scie{color:#2f6a3d;background:#eaf5ec;border-color:#c8e3cd}
-.ix-sci:before,.ix-scie:before{content:"\f058";background:#3f7d4e}
+.ix-sci:before,.ix-scie:before{content:"\f02d";background:#3f7d4e}
 .ix-scopus{color:#9a4715;background:#fdf0e5;border-color:#f2d2b8}
-.ix-scopus:before{content:"\f005";background:#c25b1d}
+.ix-scopus:before{content:"\f02d";background:#c25b1d}
