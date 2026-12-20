@@ -4,6 +4,7 @@
 #  - Your name in author lists is shown in bold automatically.
 #  - Add * after a name to mark the corresponding author (e.g., Okgi Kim*).
 #  - topics: llm, syntax, corpus, experimental, education (space-separated)
+#  - index: KCI, SSCI, A&HCI, SCIE, SCOPUS (space-separated, e.g., "SSCI A&HCI")
 # =====================================================================
 
 sidebar:
@@ -42,6 +43,7 @@ publications:
         title: Manuscript under review
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studia Linguistica
+        index: A&HCI
         details:
         note: Conditionally accepted
         topics: syntax
@@ -60,6 +62,7 @@ publications:
         title: "Beyond negation: How large language models interpret the Korean discourse marker <i>ani</i>"
         authors: Okgi Kim
         venue: The Journal of Linguistic Science
+        index: KCI
         details: "119"
         topics: llm
         link:
@@ -68,6 +71,7 @@ publications:
         title: Korean negation and moral judgment in large language models
         authors: Okgi Kim
         venue: Studies in Modern Grammar
+        index: KCI
         details: "132"
         topics: llm
         link:
@@ -76,6 +80,7 @@ publications:
         title: "Diachronic knowledge in large language models: The case of the English <i>how dare</i> construction"
         authors: Okgi Kim and Seulkee Park
         venue: The Linguistic Association of Korea Journal
+        index: KCI
         details: 34(4)
         topics: llm corpus
         link:
@@ -84,6 +89,7 @@ publications:
         title: Distributional patterns and language model preferences in the <i>have yet to</i> construction
         authors: Okgi Kim
         venue: Language Research
+        index: KCI
         details: 62(3)
         topics: llm corpus
         link:
@@ -92,6 +98,7 @@ publications:
         title: "English article use in large language models: Revisiting the Fluctuation Hypothesis"
         authors: Okgi Kim and Seulkee Park
         venue: Korean Journal of Linguistics
+        index: KCI
         details: 51(4)
         topics: llm
         link:
@@ -100,6 +107,7 @@ publications:
         title: "How masked language models represent a rare construction: The case of alternative embedded passives"
         authors: Okgi Kim
         venue: Language and Information
+        index: KCI
         details: 30(3)
         topics: llm
         link:
@@ -108,6 +116,7 @@ publications:
         title: Parallelism effects on Korean right peripheral ellipsis in large language models
         authors: Okgi Kim
         venue: Linguistic Research
+        index: KCI
         details: 43(3)
         topics: llm
         link:
@@ -116,6 +125,7 @@ publications:
         title: A pedagogical framework for AI-mediated interaction and feedback in Korean EFL contexts
         authors: Seulkee Park and Okgi Kim*
         venue: Studies in Humanities and Social Sciences
+        index: KCI
         details: "69(2): 223–246"
         topics: education
         link: https://www.researchgate.net/publication/405487863_A_Pedagogical_Framework_for_AI-Mediated_Interaction_and_Feedback_in_Korean_EFL_Contexts
@@ -124,6 +134,7 @@ publications:
         title: "Synchronic and diachronic aspects of the English <i>how come</i> construction: An HPSG analysis"
         authors: Jong-Bok Kim, Okgi Kim*, and Keunhyung Park
         venue: Lingua
+        index: SSCI A&HCI
         details: "338: 104157"
         topics: syntax corpus
         link: https://www.sciencedirect.com/science/article/pii/S0024384126000513
@@ -132,6 +143,7 @@ publications:
         title: Adnominal and illocutionary uses of the degree modifier <i>wancen</i> in Korean
         authors: Okgi Kim
         venue: Language and Linguistics
+        index: KCI
         details: "110: 171–194"
         note: In Korean
         topics: syntax
@@ -141,6 +153,7 @@ publications:
         title: "Scaffolding with generative AI in language classrooms: A critical thinking framework"
         authors: Seulkee Park and Okgi Kim*
         venue: Studies in Linguistics
+        index: KCI
         details: "77: 351–374"
         topics: education
         link: https://www.researchgate.net/publication/396975039_Scaffolding_with_Generative_AI_in_Language_Classrooms_A_Critical_Thinking_Framework
@@ -149,6 +162,7 @@ publications:
         title: "Speech-act <i>so</i> in English: A lexicalist, construction-based approach"
         authors: Okgi Kim
         venue: Language and Information
+        index: KCI
         details: "29(2): 65–87"
         topics: syntax
         link: https://www.researchgate.net/publication/395442522_Speech-act_SO_in_English_A_Lexicalist_Construction-based_Approach
@@ -157,6 +171,7 @@ publications:
         title: "English <i>how dare</i> construction: A case of grammatical constructionalization"
         authors: Okgi Kim
         venue: Korean Journal of English Language and Linguistics
+        index: KCI
         details: "25: 876–893"
         topics: syntax corpus
         link: https://www.researchgate.net/publication/393024008_English_How_Dare_Construction_A_Case_of_Grammatical_Constructionalization
@@ -165,6 +180,7 @@ publications:
         title: "English <i>why not</i> fragment questions: A corpus-based perspective"
         authors: Okgi Kim and Jong-Bok Kim
         venue: "Glossa: a journal of general linguistics"
+        index: SSCI A&HCI
         details: "10(1): 1–41"
         topics: syntax corpus
         link: https://www.researchgate.net/publication/392011220_English_why_not_fragment_questions_A_corpus-based_perspective
@@ -173,6 +189,7 @@ publications:
         title: A corpus-based study of <i>whether/if</i> & <i>wh</i> coordination
         authors: Okgi Kim
         venue: Language and Information
+        index: KCI
         details: "29(1): 71–89"
         topics: syntax corpus
         link: https://www.researchgate.net/publication/391561348_A_Corpus-based_Study_of_WhetherIf_Wh_Coordination
@@ -181,6 +198,7 @@ publications:
         title: On the island (in)sensitivity of in-situ <i>wh</i>-questions in Korean
         authors: Okgi Kim and Seulkee Park
         venue: Journal of Linguistic Studies
+        index: KCI
         details: "30(1): 49–74"
         topics: syntax
         link: https://www.researchgate.net/publication/391482968_On_the_Island_Insensitivity_of_In-situ_Wh-questions_in_Korean
@@ -189,6 +207,7 @@ publications:
         title: Mirative <i>why</i>-like <i>what</i> questions in Korean
         authors: Okgi Kim and Jong-Bok Kim
         venue: Korean Journal of Linguistics
+        index: KCI
         details: "50(1): 175–206"
         topics: syntax
         link: https://www.researchgate.net/publication/390322297_Mirative_Why-like_What_Questions_in_Korean
@@ -197,6 +216,7 @@ publications:
         title: Inverted specificational pseudoclefts as last resort for specificational afterthoughts
         authors: Okgi Kim
         venue: Korean Journal of English Language and Linguistics
+        index: KCI
         details: "25: 390–414"
         topics: syntax
         link: https://www.researchgate.net/publication/390232490_Inverted_Specificational_Pseudoclefts_as_Last_Resort_for_Specificational_Afterthoughts
@@ -205,6 +225,7 @@ publications:
         title: On the existence of Korean <i>what</i>-exclamatives
         authors: Okgi Kim
         venue: Linguistic Research
+        index: KCI
         details: "41(1): 135–168"
         topics: syntax
         link: https://www.researchgate.net/publication/379333945_On_the_existence_of_Korean_degree_what-exclamatives
@@ -213,6 +234,7 @@ publications:
         title: Prosodic realization of identification and contrastive focus in Korean multiple accusative constructions
         authors: Dong Jin Kim, Okgi Kim*, and Hanyong Park
         venue: "Glossa: a journal of general linguistics"
+        index: SSCI A&HCI
         details: "8(1): 8242"
         topics: experimental
         link: https://www.glossa-journal.org/article/id/8242/
@@ -221,6 +243,7 @@ publications:
         title: "Diachronic developments of the concessive <i>though</i>-fronting construction in American English: A corpus-based perspective"
         authors: Jungsoo Kim and Okgi Kim*
         venue: English Studies
+        index: A&HCI
         details: "104(5): 804–831"
         topics: corpus
         link: https://www.tandfonline.com/doi/full/10.1080/0013838X.2023.2249724
@@ -229,6 +252,7 @@ publications:
         title: Korean reformulative accusative construction as vacuous reformulative apposition
         authors: Okgi Kim
         venue: Linguistic Research
+        index: KCI
         details: "40(2): 217–244"
         topics: syntax
         link: https://www.researchgate.net/publication/371875389_Korean_reformulative_multiple_accusative_construction_as_vacuous_reformulative_apposition
@@ -237,6 +261,7 @@ publications:
         title: On <i>why</i>-like <i>how</i>-questions
         authors: Okgi Kim
         venue: Studies in Generative Grammar
+        index: KCI
         details: "32(3): 383–404"
         topics: syntax
         link: https://www.researchgate.net/publication/363333227_On_Why-like_How-questions_in_Korean
@@ -245,6 +270,7 @@ publications:
         title: "Negative <i>wh</i>-constructions in Korean: A discourse-based approach"
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studies in Generative Grammar
+        index: KCI
         details: "32(1): 49–74"
         topics: syntax
         link: https://www.researchgate.net/publication/359226730_Negative_Wh-constructions_in_Korean_A_Discourse-based_Approach
@@ -253,6 +279,7 @@ publications:
         title: "English <i>how come</i> constructions: A diachronic perspective"
         authors: Okgi Kim and Jong-Bok Kim
         venue: Language and Information
+        index: KCI
         details: "21(1): 121–134"
         topics: corpus
         link: https://www.researchgate.net/publication/320921231_English_How_Come_Constructions_A_Diachronic_Perspective
@@ -261,6 +288,7 @@ publications:
         title: "English <i>much of an</i> N′ construction: A corpus-based approach"
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studies in Modern Grammar
+        index: KCI
         details: "86: 47–70"
         topics: syntax corpus
         link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002065491
@@ -269,6 +297,7 @@ publications:
         title: A note on the right dislocation construction in English
         authors: Okgi Kim and Jong-Bok Kim
         venue: English Language and Linguistics
+        index: KCI
         details: "20(2): 93–106"
         topics: syntax
         link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001910177
@@ -277,6 +306,7 @@ publications:
         title: "English <i>how come</i> construction: A double life"
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studies in Generative Grammar
+        index: KCI
         details: "21(4): 587–607"
         topics: syntax
         link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606663
