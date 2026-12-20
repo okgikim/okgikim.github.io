@@ -44,7 +44,16 @@ publications:
         note: Conditionally accepted
         topics: syntax
         link:
-
+        
+      - year: Under review
+        title: Manuscript under review
+        authors: Okgi Kim
+        venue: English Language and Linguistics
+        details:
+        note: 
+        topics: syntax
+        link:
+        
       - year: 2026
         title: "Beyond negation: How large language models interpret the Korean discourse marker <i>ani</i>"
         authors: Okgi Kim
