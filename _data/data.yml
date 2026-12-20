@@ -360,6 +360,44 @@ presentations:
     title: Presentations
     show_first: 10   # number of talks shown before "Show all"
     talks:
+      - year: 2026
+        title: "Scope ambiguities with negation in Korean: Human judgments vs. LLM capabilities"
+        authors: Rok Sim, Okgi Kim, and Jong-Bok Kim
+        event: "Goethe University Frankfurt"
+        place: Frankfurt, Germany
+        date: Oct 10
+      - year: 2025
+        title: "Indeterminacy in Korean <i>what</i>-as-<i>why</i> questions"
+        authors: Jong-Bok Kim and Okgi Kim
+        event: "Workshop “Grammatical indeterminacy in empirical research”, Osnabrück University"
+        place: Osnabrück, Germany
+        date: Sep 29–30
+      - year: 2025
+        title: "Mistaken belief <i>wh</i>-constructions in Korean"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "The 58th Annual Meeting of the Societas Linguistica Europaea (SLE 2025)"
+        place: Bordeaux, France
+        date: Aug 26–29
+      - year: 2025
+        title: "English <i>how dare</i> construction: A case of grammatical constructionalization"
+        authors: Okgi Kim
+        event: "Summer Conference of the Korean Society for Language and Information, Kyungpook National University"
+        place: Daegu, Korea
+        date: Jun 14
+      - year: 2025
+        title: "Nonargumental ‘what’ as a mirative strategy in Korean: Evidence from ‘why’-like ‘what’ questions"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "The 14th Workshop on Theoretical East Asian Linguistics (TEAL-14), University of Southern California"
+        place: Los Angeles, CA
+        date: Mar 18–20
+        note: Poster
+      - year: 2025
+        title: "Korean coordinated <i>wh</i>-questions: An experimental approach"
+        authors: Youn-Gyu Park, Okgi Kim, and Jong-Bok Kim
+        event: "The 19th Workshop in General Linguistics (WIGL 19), University of Wisconsin–Madison"
+        place: Madison, WI
+        date: Mar 14–16
+        note: Best abstract award
       - year: 2024
         title: Elliptical constructions in sign languages
         authors: Okgi Kim, Seulkee Park, and Jong-Bok Kim
@@ -373,11 +411,23 @@ presentations:
         place: Seoul, Korea
         date: Nov 9
       - year: 2024
+        title: "<i>Why not?</i> fragment questions: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "The 10th Biennial International Conference on the Linguistics of Contemporary English (BICLCE 2024), University of Alicante"
+        place: Alicante, Spain
+        date: Sep 26–28
+      - year: 2024
         title: "Korean coordinated <i>wh</i>-questions: A theoretical and experimental perspective"
         authors: Youn-Gyu Park, Okgi Kim, and Jong-Bok Kim
         event: Research Workshop on Fragments in Seoul, ISLI, Kyung Hee University
         place: Seoul, Korea
         date: Sep 7
+      - year: 2024
+        title: "Nonstandard ‘what’ as a mirativity strategy in Korean"
+        authors: Okgi Kim
+        event: "2024 Summer Joint Linguistics Conference: Data Mining and Linguistic Research, Chungnam National University"
+        place: Daejeon, Korea
+        date: Aug 20–21
       - year: 2024
         title: "Elliptical <i>why not?</i> questions: A corpus-based perspective"
         authors: Okgi Kim and Jong-Bok Kim
@@ -388,8 +438,14 @@ presentations:
         title: "English <i>why not?</i> fragment questions: A corpus-based perspective"
         authors: Okgi Kim and Jong-Bok Kim
         event: The 45th International Computer Archive of Modern and Medieval English Conference (ICAME 45)
-        place:
+        place: Vigo, Spain
         date: Jun 18–22
+      - year: 2024
+        title: "Similarities and differences between coordinated <i>wh</i>-questions in English and Korean"
+        authors: Youn-Gyu Park and Okgi Kim
+        event: "Joint Workshop of the Department of Language and Information, Pusan National University, and ISLI, Kyung Hee University"
+        place: Busan, Korea
+        date: Apr 26
       - year: 2023
         title: "Elliptical <i>why not?</i>: A corpus-based perspective"
         authors: Okgi Kim and Jong-Bok Kim
@@ -505,6 +561,31 @@ presentations:
         event: The 15th Workshop in General Linguistics (WIGL 15), University of Wisconsin–Madison
         place: Madison, WI
         date: Apr 7
+      - year: 2018
+        title: "Morphosyntactic form of Korean fragments is relevant to their resolution"
+        authors: Joanna Nykiel, Jong-Bok Kim, Rok Sim, and Okgi Kim
+        event: "The 92nd Annual Meeting of the Linguistic Society of America (LSA 92)"
+        place: Salt Lake City, UT
+        date: Jan 4–7
+        note: Poster
+      - year: 2015
+        title: "English <i>how come</i> construction: A diachronic perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "Joint Conference of the Korean Association for Corpus Linguistics (KACL) and the Discourse and Cognitive Linguistics Society of Korea (DISCOG), Hankuk University of Foreign Studies"
+        place: Seoul, Korea
+        date: Oct 17
+      - year: 2015
+        title: "The <i>much of an</i> N′ construction: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "Conference of the Korean Association for Corpus Linguistics (KACL), Seoul National University"
+        place: Seoul, Korea
+        date: Apr 25
+      - year: 2015
+        title: "Vacuous object extraposition in English: Interactions between the lexicon and discourse functions"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: "The 7th Annual Meeting of the Illinois Language and Linguistics Society (ILLS 7), University of Illinois at Urbana–Champaign"
+        place: Urbana, IL
+        date: Apr 17–18
       - year: 2015
         title: Is <i>much</i> enough of a quantifier? A corpus-based perspective
         authors: Okgi Kim and Jong-Bok Kim
