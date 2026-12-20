@@ -1,24 +1,9 @@
 ---
 layout: default
 ---
-
-
-{% include career-profile.html %}
-
-{% unless site.data.data.sidebar.education %}
-  {% include education.html %}
-{% endunless %}
-
-{% include progress.html %}
-
-{% include publications.html %}
-
-{% include proceedings.html %}
-
-{% include dissertation.html %}
-
-{% include presentations.html %}
-
-{% include teaching.html %} 
-
-{% include projects.html %} 
+{% include section-about.html %}
+{% include section-positions.html %}
+{% include section-publications.html %}
+{% include section-presentations.html %}
+{% include section-teaching.html %}
+{% include section-projects.html %}

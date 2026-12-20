@@ -1,533 +1,608 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
+# =====================================================================
+#  Okgi Kim — Academic homepage data
+#  Edit this file to update the website. Keep the indentation (spaces).
+#  - Your name in author lists is shown in bold automatically.
+#  - Add * after a name to mark the corresponding author (e.g., Okgi Kim*).
+#  - topics: llm, syntax, corpus, experimental, education (space-separated)
+# =====================================================================
 
 sidebar:
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
-
-    # Profile information
     name: Okgi Kim
+    korean_name: 김옥기
     tagline: Assistant Professor of English Linguistics
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
-
-    # Sidebar links
+    affiliation: Department of English Education
+    institution: Gyeongkuk National University, Korea
+    avatar: profile.png
     email: okgikim@gknu.ac.kr
-    phone:
-    website: https://okgikim.github.io
+    website: okgikim.github.io
     ORCiD: 0009-0002-2092-0886
-    github:
-    gitlab:
-    bitbucket:
     CV: https://www.dropbox.com/scl/fi/2b48m7os7jzldbmrwoio4/CV_250212.pdf?rlkey=0hispjl7g324yx757lr8gvqs8&st=wainb6f8&dl=0
-    stack-overflow:
-    codewars:
-    goodreads:
     ResearchGate: https://www.researchgate.net/profile/Okgi-Kim
     GoogleScholar: https://scholar.google.com/citations?user=USiCyvgAAAAJ
 
-CV:
-    title: CV
-    link: https://www.dropbox.com/scl/fi/2b48m7os7jzldbmrwoio4/CV_250212.pdf?rlkey=0hispjl7g324yx757lr8gvqs8&st=wainb6f8&dl=0
-
-career-profile:
+about:
     title: About
     summary: |
         I am an Assistant Professor in the Department of English Education at Gyeongkuk National University, Korea, and Director of the university's Subject Education Research Institute. I received my PhD in Linguistics from the University of Wisconsin–Milwaukee in 2022.
 
         My research lies at the interface of syntax, semantics, and pragmatics, with a particular focus on non-canonical constructions in English and Korean, including <i>wh</i>-constructions, ellipsis, and exclamatives. I combine corpus-based, experimental, and constraint-based (HPSG and Construction Grammar) approaches. More recently, I have been investigating how large language models represent grammatical and discourse knowledge, and what their behavior can tell us about human language.
+    interests:
+        - Syntax–semantics–pragmatics interface
+        - Construction Grammar & HPSG
+        - Non-canonical constructions in English & Korean
+        - Corpus & diachronic linguistics
+        - Experimental syntax
+        - Large language models & linguistics
+
+education:
+    - degree: PhD in Linguistics
+      university: University of Wisconsin–Milwaukee, USA
+      time: "2022"
+
+positions:
+    - role: Assistant Professor
+      time: "[start year]–Present"
+      place: Department of English Education, Gyeongkuk National University
+    - role: Director, Subject Education Research Institute
+      time: "[start year]–Present"
+      place: Gyeongkuk National University
+    - role: Academic Research Professor
+      time: 2024–Present
+      place: Institute for the Study of Language and Information (ISLI), Kyung Hee University
+    - role: Lecturer
+      time: 2022–Present
+      place: Department of English Linguistics and Literature, Kyung Hee University
+    - role: Distinguished Dissertation Fellow
+      time: 2021–2022
+      place: Graduate School, University of Wisconsin–Milwaukee
+    - role: Teaching Assistant (Sole Instructor)
+      time: 2019–2021
+      place: Department of Linguistics, University of Wisconsin–Milwaukee
+    - role: Teaching Assistant (Discussion Section Instructor)
+      time: 2018–2019
+      place: Department of Linguistics, University of Wisconsin–Milwaukee
 
 publications:
     title: Journal Articles
-    intro: |
-
     papers:
-
-      - title: "Under review (conditionally accepted). <i>Studia Linguistica</i>."
-        link:
+      - year: Under review
+        title: Manuscript under review
         authors: Okgi Kim and Jong-Bok Kim
-        conference:
-
-      - title: "2026. <strong>Beyond negation: How large language models interpret the Korean discourse marker <i>ani</i></strong>. <i>The Journal of Linguistic Science</i> 119."
+        venue: Studia Linguistica
+        details:
+        note: Conditionally accepted
+        topics: syntax
         link:
+
+      - year: 2026
+        title: "Beyond negation: How large language models interpret the Korean discourse marker <i>ani</i>"
         authors: Okgi Kim
-        conference:
-
-      - title: "2026. <strong>Korean negation and moral judgment in large language models</strong>. <i>Studies in Modern Grammar</i> 132."
+        venue: The Journal of Linguistic Science
+        details: "119"
+        topics: llm
         link:
+
+      - year: 2026
+        title: Korean negation and moral judgment in large language models
         authors: Okgi Kim
-        conference:
-
-      - title: "2026. <strong>Diachronic knowledge in large language models: The case of the English <i>how dare</i> construction</strong>. <i>The Linguistic Association of Korea Journal</i> 34(4)."
+        venue: Studies in Modern Grammar
+        details: "132"
+        topics: llm
         link:
+
+      - year: 2026
+        title: "Diachronic knowledge in large language models: The case of the English <i>how dare</i> construction"
         authors: Okgi Kim and Seulkee Park
-        conference:
-
-      - title: "2026. <strong>Distributional patterns and language model preferences in the <i>have yet to</i> construction</strong>. <i>Language Research</i> 62(3)."
+        venue: The Linguistic Association of Korea Journal
+        details: 34(4)
+        topics: llm corpus
         link:
+
+      - year: 2026
+        title: Distributional patterns and language model preferences in the <i>have yet to</i> construction
         authors: Okgi Kim
-        conference:
-
-      - title: "2026. <strong>English article use in large language models: Revisiting the Fluctuation Hypothesis</strong>. <i>Korean Journal of Linguistics</i> 51(4)."
+        venue: Language Research
+        details: 62(3)
+        topics: llm corpus
         link:
+
+      - year: 2026
+        title: "English article use in large language models: Revisiting the Fluctuation Hypothesis"
         authors: Okgi Kim and Seulkee Park
-        conference:
-
-      - title: "2026. <strong>How masked language models represent a rare construction: The case of alternative embedded passives</strong>. <i>Language and Information</i> 30(3)."
+        venue: Korean Journal of Linguistics
+        details: 51(4)
+        topics: llm
         link:
-        authors: Okgi Kim
-        conference:
 
-      - title: "2026. <strong>Parallelism effects on Korean right peripheral ellipsis in large language models</strong>. <i>Linguistic Research</i> 43(3)."
+      - year: 2026
+        title: "How masked language models represent a rare construction: The case of alternative embedded passives"
+        authors: Okgi Kim
+        venue: Language and Information
+        details: 30(3)
+        topics: llm
         link:
-        authors: Okgi Kim
-        conference:
 
-      - title: "2026. <strong>A pedagogical framework for AI-mediated interaction and feedback in Korean EFL contexts</strong>. <i>Studies in Humanities and Social Sciences</i> 69(2): 223–246."
+      - year: 2026
+        title: Parallelism effects on Korean right peripheral ellipsis in large language models
+        authors: Okgi Kim
+        venue: Linguistic Research
+        details: 43(3)
+        topics: llm
+        link:
+
+      - year: 2026
+        title: A pedagogical framework for AI-mediated interaction and feedback in Korean EFL contexts
+        authors: Seulkee Park and Okgi Kim*
+        venue: Studies in Humanities and Social Sciences
+        details: "69(2): 223–246"
+        topics: education
         link: https://www.researchgate.net/publication/405487863_A_Pedagogical_Framework_for_AI-Mediated_Interaction_and_Feedback_in_Korean_EFL_Contexts
-        authors: Seulkee Park and Okgi Kim (corresponding author)
-        conference:
 
-      - title: "2026. <strong>Synchronic and diachronic aspects of the English <i>how come</i> construction: An HPSG analysis</strong>. <i>Lingua</i> 338: 104157."
+      - year: 2026
+        title: "Synchronic and diachronic aspects of the English <i>how come</i> construction: An HPSG analysis"
+        authors: Jong-Bok Kim, Okgi Kim*, and Keunhyung Park
+        venue: Lingua
+        details: "338: 104157"
+        topics: syntax corpus
         link: https://www.sciencedirect.com/science/article/pii/S0024384126000513
-        authors: Jong-Bok Kim, Okgi Kim (corresponding author), and Keunhyung Park
-        conference:
 
-      - title: "2025. <strong>Adnominal and illocutionary uses of the degree modifier <i>wancen</i> in Korean</strong> (in Korean). <i>Language and Linguistics</i> 110: 171–194."
+      - year: 2025
+        title: Adnominal and illocutionary uses of the degree modifier <i>wancen</i> in Korean
+        authors: Okgi Kim
+        venue: Language and Linguistics
+        details: "110: 171–194"
+        note: In Korean
+        topics: syntax
         link: https://www.researchgate.net/publication/397935966_Adnominal_and_illocutionary_uses_of_degree_modifier_wancen_in_Korean_written_in_Korean
-        authors: Okgi Kim
-        conference:
 
-      - title: "2025. <strong>Scaffolding with generative AI in language classrooms: A critical thinking framework</strong>. <i>Studies in Linguistics</i> 77: 351–374."
+      - year: 2025
+        title: "Scaffolding with generative AI in language classrooms: A critical thinking framework"
+        authors: Seulkee Park and Okgi Kim*
+        venue: Studies in Linguistics
+        details: "77: 351–374"
+        topics: education
         link: https://www.researchgate.net/publication/396975039_Scaffolding_with_Generative_AI_in_Language_Classrooms_A_Critical_Thinking_Framework
-        authors: Seulkee Park and Okgi Kim (corresponding author)
-        conference:
 
-      - title: "2025. <strong>Speech-act <i>so</i> in English: A lexicalist, construction-based approach</strong>. <i>Language and Information</i> 29(2): 65–87."
+      - year: 2025
+        title: "Speech-act <i>so</i> in English: A lexicalist, construction-based approach"
+        authors: Okgi Kim
+        venue: Language and Information
+        details: "29(2): 65–87"
+        topics: syntax
         link: https://www.researchgate.net/publication/395442522_Speech-act_SO_in_English_A_Lexicalist_Construction-based_Approach
-        authors: Okgi Kim
-        conference:
 
-      - title: "2025. <strong>English <i>how dare</i> construction: A case of grammatical constructionalization</strong>. <i>Korean Journal of English Language and Linguistics</i> 25: 876–893."
+      - year: 2025
+        title: "English <i>how dare</i> construction: A case of grammatical constructionalization"
+        authors: Okgi Kim
+        venue: Korean Journal of English Language and Linguistics
+        details: "25: 876–893"
+        topics: syntax corpus
         link: https://www.researchgate.net/publication/393024008_English_How_Dare_Construction_A_Case_of_Grammatical_Constructionalization
-        authors: Okgi Kim
-        conference:
 
-      - title: "2025. <strong>English <i>why not</i> fragment questions: A corpus-based perspective</strong>. <i>Glossa: a journal of general linguistics</i> 10(1): 1–41."
+      - year: 2025
+        title: "English <i>why not</i> fragment questions: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: "Glossa: a journal of general linguistics"
+        details: "10(1): 1–41"
+        topics: syntax corpus
         link: https://www.researchgate.net/publication/392011220_English_why_not_fragment_questions_A_corpus-based_perspective
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2025. <strong>A corpus-based study of <i>whether/if</i> & <i>wh</i> coordination</strong>. <i>Language and Information</i> 29(1): 71–89."
+      - year: 2025
+        title: A corpus-based study of <i>whether/if</i> & <i>wh</i> coordination
+        authors: Okgi Kim
+        venue: Language and Information
+        details: "29(1): 71–89"
+        topics: syntax corpus
         link: https://www.researchgate.net/publication/391561348_A_Corpus-based_Study_of_WhetherIf_Wh_Coordination
-        authors: Okgi Kim
-        conference:
 
-      - title: "2025. <strong>On the island (in)sensitivity of in-situ <i>wh</i>-questions in Korean</strong>. <i>Journal of Linguistic Studies</i> 30(1): 49–74."
-        link: https://www.researchgate.net/publication/391482968_On_the_Island_Insensitivity_of_In-situ_Wh-questions_in_Korean
+      - year: 2025
+        title: On the island (in)sensitivity of in-situ <i>wh</i>-questions in Korean
         authors: Okgi Kim and Seulkee Park
-        conference:
+        venue: Journal of Linguistic Studies
+        details: "30(1): 49–74"
+        topics: syntax
+        link: https://www.researchgate.net/publication/391482968_On_the_Island_Insensitivity_of_In-situ_Wh-questions_in_Korean
 
-      - title: "2025. <strong>Mirative <i>why</i>-like <i>what</i> questions in Korean</strong>. <i>Korean Journal of Linguistics</i> 50(1): 175–206."
+      - year: 2025
+        title: Mirative <i>why</i>-like <i>what</i> questions in Korean
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: Korean Journal of Linguistics
+        details: "50(1): 175–206"
+        topics: syntax
         link: https://www.researchgate.net/publication/390322297_Mirative_Why-like_What_Questions_in_Korean
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2025. <strong>Inverted specificational pseudoclefts as last resort for specificational afterthoughts</strong>. <i>Korean Journal of English Language and Linguistics</i> 25: 390–414."
+      - year: 2025
+        title: Inverted specificational pseudoclefts as last resort for specificational afterthoughts
+        authors: Okgi Kim
+        venue: Korean Journal of English Language and Linguistics
+        details: "25: 390–414"
+        topics: syntax
         link: https://www.researchgate.net/publication/390232490_Inverted_Specificational_Pseudoclefts_as_Last_Resort_for_Specificational_Afterthoughts
-        authors: Okgi Kim
-        conference:
 
-      - title: "2024. <strong>On the existence of Korean <i>what</i>-exclamatives</strong>. <i>Linguistic Research</i> 41(1): 135–168."
+      - year: 2024
+        title: On the existence of Korean <i>what</i>-exclamatives
+        authors: Okgi Kim
+        venue: Linguistic Research
+        details: "41(1): 135–168"
+        topics: syntax
         link: https://www.researchgate.net/publication/379333945_On_the_existence_of_Korean_degree_what-exclamatives
-        authors: Okgi Kim
-        conference:
 
-      - title: "2023. <strong>Prosodic realization of identification and contrastive focus in Korean multiple accusative constructions</strong>. <i>Glossa: a journal of general linguistics</i> 8(1): 8242."
+      - year: 2023
+        title: Prosodic realization of identification and contrastive focus in Korean multiple accusative constructions
+        authors: Dong Jin Kim, Okgi Kim*, and Hanyong Park
+        venue: "Glossa: a journal of general linguistics"
+        details: "8(1): 8242"
+        topics: experimental
         link: https://www.glossa-journal.org/article/id/8242/
-        authors: Dong Jin Kim, Okgi Kim (corresponding author), and Hanyong Park
-        conference:
 
-      - title: "2023. <strong>Diachronic developments of the concessive <i>though</i>-fronting construction in American English: A corpus-based perspective</strong>. <i>English Studies</i> 104(5): 804–831."
+      - year: 2023
+        title: "Diachronic developments of the concessive <i>though</i>-fronting construction in American English: A corpus-based perspective"
+        authors: Jungsoo Kim and Okgi Kim*
+        venue: English Studies
+        details: "104(5): 804–831"
+        topics: corpus
         link: https://www.tandfonline.com/doi/full/10.1080/0013838X.2023.2249724
-        authors: Jungsoo Kim and Okgi Kim (corresponding author)
-        conference:
 
-      - title: "2023. <strong>Korean reformulative accusative construction as vacuous reformulative apposition</strong>. <i>Linguistic Research</i> 40(2): 217–244."
+      - year: 2023
+        title: Korean reformulative accusative construction as vacuous reformulative apposition
+        authors: Okgi Kim
+        venue: Linguistic Research
+        details: "40(2): 217–244"
+        topics: syntax
         link: https://www.researchgate.net/publication/371875389_Korean_reformulative_multiple_accusative_construction_as_vacuous_reformulative_apposition
-        authors: Okgi Kim
-        conference:
 
-      - title: "2022. <strong>On <i>why</i>-like <i>how</i>-questions</strong>. <i>Studies in Generative Grammar</i> 32(3): 383–404."
+      - year: 2022
+        title: On <i>why</i>-like <i>how</i>-questions
+        authors: Okgi Kim
+        venue: Studies in Generative Grammar
+        details: "32(3): 383–404"
+        topics: syntax
         link: https://www.researchgate.net/publication/363333227_On_Why-like_How-questions_in_Korean
-        authors: Okgi Kim
-        conference:
 
-      - title: "2022. <strong>Negative <i>wh</i>-constructions in Korean: A discourse-based approach</strong>. <i>Studies in Generative Grammar</i> 32(1): 49–74."
+      - year: 2022
+        title: "Negative <i>wh</i>-constructions in Korean: A discourse-based approach"
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: Studies in Generative Grammar
+        details: "32(1): 49–74"
+        topics: syntax
         link: https://www.researchgate.net/publication/359226730_Negative_Wh-constructions_in_Korean_A_Discourse-based_Approach
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2017. <strong>English <i>how come</i> constructions: A diachronic perspective</strong>. <i>Language and Information</i> 21(1): 121–134."
+      - year: 2017
+        title: "English <i>how come</i> constructions: A diachronic perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: Language and Information
+        details: "21(1): 121–134"
+        topics: corpus
         link: https://www.researchgate.net/publication/320921231_English_How_Come_Constructions_A_Diachronic_Perspective
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2015. <strong>English <i>much of an</i> N′ construction: A corpus-based approach</strong>. <i>Studies in Modern Grammar</i> 86: 47–70."
+      - year: 2015
+        title: "English <i>much of an</i> N′ construction: A corpus-based approach"
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: Studies in Modern Grammar
+        details: "86: 47–70"
+        topics: syntax corpus
         link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002065491
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2014. <strong>A note on the right dislocation construction in English</strong>. <i>English Language and Linguistics</i> 20(2): 93–106."
+      - year: 2014
+        title: A note on the right dislocation construction in English
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: English Language and Linguistics
+        details: "20(2): 93–106"
+        topics: syntax
         link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001910177
-        authors: Okgi Kim and Jong-Bok Kim
-        conference:
 
-      - title: "2014. <strong>English <i>how come</i> construction: A double life</strong>. <i>Studies in Generative Grammar</i> 21(4): 587–607."
-        link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606663
+      - year: 2014
+        title: "English <i>how come</i> construction: A double life"
         authors: Okgi Kim and Jong-Bok Kim
-        conference:
+        venue: Studies in Generative Grammar
+        details: "21(4): 587–607"
+        topics: syntax
+        link: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606663
 
 proceedings:
     title: Conference Proceedings
-    intro: |
-
     papers:
-
-      - title: "Kim, Okgi. 2022. <strong>On Korean <i>what</i>-exclamatives</strong>. <i>Proceedings of the 52nd Annual Meeting of the North East Linguistic Society</i> (NELS 52), Vol. 2, 149–158."
+      - year: 2022
+        title: On Korean <i>what</i>-exclamatives
+        authors: Okgi Kim
+        venue: Proceedings of the 52nd Annual Meeting of the North East Linguistic Society (NELS 52)
+        details: "Vol. 2, 149–158"
         link: https://ling.auf.net/lingbuzz/006672
-        authors:
-        conference:
 
-      - title: "Kim, Okgi. 2021. <strong>Reformulative multiple accusative constructions as vacuous reformulative appositions</strong>. <i>Proceedings of the 56th Annual Meeting of the Chicago Linguistic Society</i> (CLS 56), 243–256."
+      - year: 2021
+        title: Reformulative multiple accusative constructions as vacuous reformulative appositions
+        authors: Okgi Kim
+        venue: Proceedings of the 56th Annual Meeting of the Chicago Linguistic Society (CLS 56)
+        details: 243–256
         link: https://ling.auf.net/lingbuzz/006742
-        authors:
-        conference:
 
-      - title: "Kim, Okgi. 2021. <strong>On the syntactic position of ‘why’-like ‘what’ in Korean</strong>. In Annie Holtz, Iva Kovač, Rasmus Puggaard-Rode, and Joanna Wall (eds.), <i>Proceedings of the 29th Conference of the Student Organization of Linguistics in Europe</i> (ConSOLE XXIX), 66–78."
+      - year: 2021
+        title: On the syntactic position of ‘why’-like ‘what’ in Korean
+        authors: Okgi Kim
+        venue: Proceedings of the 29th Conference of the Student Organization of Linguistics in Europe (ConSOLE XXIX)
+        details: "66–78. Eds. Annie Holtz, Iva Kovač, Rasmus Puggaard-Rode, and Joanna Wall"
         link: https://www.universiteitleiden.nl/binaries/content/assets/geesteswetenschappen/lucl/sole/consolexxix.pdf
-        authors:
-        conference:
 
-      - title: "Kim, Okgi and Seulkee Park. 2021. <strong>Correlations between island (in)sensitivity and base positions of (non-)standard <i>wh</i>-in-situ</strong>. <i>Proceedings of the Linguistic Society of America</i> 6(1): 806–814."
+      - year: 2021
+        title: Correlations between island (in)sensitivity and base positions of (non-)standard <i>wh</i>-in-situ
+        authors: Okgi Kim and Seulkee Park
+        venue: Proceedings of the Linguistic Society of America
+        details: "6(1): 806–814"
         link: https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5019
-        authors:
-        conference:
 
-      - title: "Kim, Okgi. 2021. <strong>On the syntax of ‘why’-like ‘how’ in Korean</strong>. <i>Proceedings of the Linguistic Society of America</i> 6(1): 788–796."
+      - year: 2021
+        title: On the syntax of ‘why’-like ‘how’ in Korean
+        authors: Okgi Kim
+        venue: Proceedings of the Linguistic Society of America
+        details: "6(1): 788–796"
         link: https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5018
-        authors:
-        conference:
 
-      - title: "Kim, Okgi. 2020. <strong>On the syntax of negative <i>wh</i>-constructions in Korean</strong>. In Minh Le Nguyen, Mai Chi Luong, and Sanghoun Song (eds.), <i>Proceedings of the 34th Pacific Asia Conference on Language, Information and Computation</i> (PACLIC 34), 113–121."
+      - year: 2020
+        title: On the syntax of negative <i>wh</i>-constructions in Korean
+        authors: Okgi Kim
+        venue: Proceedings of the 34th Pacific Asia Conference on Language, Information and Computation (PACLIC 34)
+        details: "113–121. Eds. Minh Le Nguyen, Mai Chi Luong, and Sanghoun Song"
         link: https://aclanthology.org/2020.paclic-1.14/
-        authors:
-        conference:
 
-      - title: "Nykiel, Joanna, Jong-Bok Kim, Rok Sim, and Okgi Kim. 2018. <strong>Morphosyntactic form of Korean fragments is relevant to their resolution</strong>. <i>Proceedings of the Linguistic Society of America</i> 3, Article 27: 1–14."
+      - year: 2018
+        title: Morphosyntactic form of Korean fragments is relevant to their resolution
+        authors: Joanna Nykiel, Jong-Bok Kim, Rok Sim, and Okgi Kim
+        venue: Proceedings of the Linguistic Society of America
+        details: "3, Article 27: 1–14"
         link: https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/4315
-        authors:
-        conference:
 
 dissertation:
     title: Doctoral Dissertation
-    intro: |
-
     papers:
-
-      - title: "Kim, Okgi. 2022. <strong>The syntax and semantics of non-standard <i>wh</i>-constructions in Korean</strong>. PhD dissertation, University of Wisconsin–Milwaukee."
+      - year: 2022
+        title: The syntax and semantics of non-standard <i>wh</i>-constructions in Korean
+        authors: Okgi Kim
+        venue: PhD dissertation, University of Wisconsin–Milwaukee
+        details:
         link: https://ling.auf.net/lingbuzz/006743
-        authors:
-        conference:
 
 presentations:
-    title: Selected Presentations
-    intro: |
-
-    papers:
-      - title: "Kim, Okgi, Seulkee Park, and Jong-Bok Kim. 2024. <strong>Elliptical constructions in sign languages</strong>. Graduate Seminar on the Integration of Visual and Spoken Languages, Department of Applied Linguistics and Sign Languages, Chosun University, Gwangju, Korea. December 13."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2024. <strong>Nonstandard ‘why’-like ‘what’ construction as a mirative strategy in Korean</strong>. 2024 Fall Joint Conference of the Korean Generative Grammar Circle (KGGC) and the Korean Society for Language and Information (KSLI), Chung-Ang University, Seoul. November 9."
-        link:
-        authors:
-        conference:
-
-      - title: "Park, Youn-Gyu, Okgi Kim, and Jong-Bok Kim. 2024. <strong>Korean coordinated <i>wh</i>-questions: A theoretical and experimental perspective</strong>. 2024 Research Workshop on Fragments in Seoul, Institute for the Study of Language and Information, Kyung Hee University. September 7."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2024. <strong>Elliptical <i>why not?</i> questions: A corpus-based perspective</strong>. Fragments 2024 Research Seminar, Joint Workshops on Fragments, Language Variation and Textual Categorisation (LVTC) Research Group, University of Vigo, Spain. June 22."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2024. <strong>English <i>why not?</i> fragment questions: A corpus-based perspective</strong>. The 45th International Computer Archive of Modern and Medieval English Conference (ICAME 45). June 18–22."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2023. <strong>Elliptical <i>why not?</i>: A corpus-based perspective</strong>. The Linguistic Society of Korea Winter Conference. December 9."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2023. <strong>Korean <i>what</i>-exclamatives and their implications</strong>. Invited talk, The Korean Society for Language and Information. September 23."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2022. <strong>Reformulative accusative constructions in Korean</strong>. The Linguistic Society of Korea Winter Conference (online). December 10."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2022. <strong>On the syntax and semantics of ‘what’-exclamatives in Korean</strong>. Poster, the 96th Annual Meeting of the Linguistic Society of America (LSA 96). January 6–9."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2021. <strong>How can ‘what’-questions be interpreted as ‘why’-questions?</strong> 2021 Winter Young Scholar Symposium, The Linguistic Society of Korea and ISLI, Kyung Hee University (online). December 9–11."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2021. <strong>There are ‘what’-exclamatives in Korean!</strong> Poster, the 52nd Annual Meeting of the North East Linguistic Society (NELS 52), Rutgers University (online). October 29–31."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2021. <strong>Korean has ‘what’-exclamatives!</strong> The 15th Arizona Linguistics Circle (ALC 15) (online). October 15–17."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2021. <strong>A construction-based approach to negative <i>wh</i>-constructions in Korean</strong>. Korean Linguistics in Crosslinguistic Context (KLCC), Cornell University (online). June 4–6."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2021. <strong>Negative <i>wh</i>-constructions in Korean: A construction-based perspective</strong>. The 29th Joint Workshop on Linguistics and Language Processing (JWLLP 29), The Hong Kong Polytechnic University (online). June 4."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2021. <strong>On the syntax of ‘why’-like ‘what’ in Korean</strong>. The 29th Conference of the Student Organization of Linguistics in Europe (ConSOLE XXIX) (online). January 26–28."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Seulkee Park. 2021. <strong>The double life of <i>mwes-ulo</i> ‘what-with’: A reason <i>wh</i>-adverb and an instrumental <i>wh</i>-nominal</strong>. The 95th Annual Meeting of the Linguistic Society of America (LSA 95) (online). January 7–10."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2021. <strong>On the syntax of ‘why’-like ‘how’ in Korean</strong>. Poster, the 95th Annual Meeting of the Linguistic Society of America (LSA 95) (online). January 7–10."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2020. <strong>On the syntax of negative <i>wh</i>-constructions in Korean</strong>. The 34th Pacific Asia Conference on Language, Information and Computation (PACLIC 34), VNU University of Science, Hanoi (online). October 24–26."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2020. <strong>Korean topic-type multiple accusative constructions as vacuous reformulative appositions</strong>. The 56th Annual Meeting of the Chicago Linguistic Society (CLS 56), The University of Chicago. April 30–May 2 (conference canceled due to COVID-19)."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2020. <strong>Specificational afterthoughts in English as inverted specificational pseudoclefts</strong>. Poster, the 94th Annual Meeting of the Linguistic Society of America (LSA 94), New Orleans, LA. January 2–5."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Dong Jin, Okgi Kim, and Hanyong Park. 2019. <strong>Prosodic realization of multiple accusative construction in Korean</strong>. Poster, Hanyang International Symposium on Phonetics and Cognitive Sciences of Language (HISPhonCog 2019), Hanyang University, Seoul. May 24–25."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi. 2019. <strong>Specificational right dislocation in Korean as remnant-VP movement</strong>. The 11th Annual Meeting of the Illinois Language and Linguistics Society (ILLS 11), University of Illinois at Urbana–Champaign. April 26–28."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2018. <strong>English <i>how come</i> construction: A corpus-based perspective</strong>. The 15th Workshop in General Linguistics (WIGL 15), University of Wisconsin–Madison. April 7."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2015. <strong>Is <i>much</i> enough of a quantifier? A corpus-based perspective</strong>. The 10th Annual Purdue Linguistics Association Symposium (PLA 10), Purdue University. April 10–11."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2014. <strong>Right dislocation construction in English: A constraint-based approach</strong>. The 30th Northwest Linguistics Conference (NWLC 30), Simon Fraser University, Canada. April 26–27."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2013. <strong><i>What with</i> absolute constructions: A corpus-based approach</strong>. 2013 Joint Conference of the Korean Association for Corpus Linguistics (KACL) and the Linguistic Association of Korea, Jeonju University, Korea. May 23."
-        link:
-        authors:
-        conference:
-
-      - title: "Kim, Okgi and Jong-Bok Kim. 2012. <strong><i>How come</i> and <i>why</i>: Similarities and differences</strong>. The 8th International Congress on English Grammar (ICEG 8), The Hong Kong Polytechnic University. April 26–27."
-        link:
-        authors:
-        conference:
-
-      - title: "Lee, Seung-Han, Okgi Kim, and Jong-Bok Kim. 2011. <strong>English <i>how come</i> construction: A double life</strong>. The 5th Arizona Linguistics Circle (ALC 5), The University of Arizona. October 28–30."
-        link:
-        authors:
-        conference:
-
-experiences:
-
-    - role: Assistant Professor
-      time: "[start year]–Present"
-      company: Department of English Education, Gyeongkuk National University, Korea
-      details: |
-
-    - role: Director, Subject Education Research Institute
-      time: "[start year]–Present"
-      company: Gyeongkuk National University, Korea
-      details: |
-
-    - role: Academic Research Professor
-      time: 2024–Present
-      company: Institute for the Study of Language and Information (ISLI), Kyung Hee University, Seoul
-      details: |
-
-    - role: Lecturer
-      time: 2022–Present
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-
-    - role: Teaching Assistant (Sole Instructor)
-      time: 2019–2021
-      company: Department of Linguistics, University of Wisconsin–Milwaukee, USA
-      details: |
-
-    - role: Teaching Assistant (Discussion Section Instructor)
-      time: 2018–2019
-      company: Department of Linguistics, University of Wisconsin–Milwaukee, USA
-      details: |
-
-    - role: Distinguished Dissertation Fellowship
-      time: 2021–2022
-      company: Graduate School, University of Wisconsin–Milwaukee, USA
-      details: |
+    title: Presentations
+    show_first: 10   # number of talks shown before "Show all"
+    talks:
+      - year: 2024
+        title: Elliptical constructions in sign languages
+        authors: Okgi Kim, Seulkee Park, and Jong-Bok Kim
+        event: Graduate Seminar on the Integration of Visual and Spoken Languages, Chosun University
+        place: Gwangju, Korea
+        date: Dec 13
+      - year: 2024
+        title: Nonstandard ‘why’-like ‘what’ construction as a mirative strategy in Korean
+        authors: Okgi Kim and Jong-Bok Kim
+        event: Fall Joint Conference of KGGC and KSLI, Chung-Ang University
+        place: Seoul, Korea
+        date: Nov 9
+      - year: 2024
+        title: "Korean coordinated <i>wh</i>-questions: A theoretical and experimental perspective"
+        authors: Youn-Gyu Park, Okgi Kim, and Jong-Bok Kim
+        event: Research Workshop on Fragments in Seoul, ISLI, Kyung Hee University
+        place: Seoul, Korea
+        date: Sep 7
+      - year: 2024
+        title: "Elliptical <i>why not?</i> questions: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: Fragments 2024 Research Seminar, LVTC Research Group, University of Vigo
+        place: Vigo, Spain
+        date: Jun 22
+      - year: 2024
+        title: "English <i>why not?</i> fragment questions: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 45th International Computer Archive of Modern and Medieval English Conference (ICAME 45)
+        place:
+        date: Jun 18–22
+      - year: 2023
+        title: "Elliptical <i>why not?</i>: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The Linguistic Society of Korea Winter Conference
+        place: Korea
+        date: Dec 9
+      - year: 2023
+        title: Korean <i>what</i>-exclamatives and their implications
+        authors: Okgi Kim
+        event: The Korean Society for Language and Information
+        place: Korea
+        date: Sep 23
+        note: Invited talk
+      - year: 2022
+        title: Reformulative accusative constructions in Korean
+        authors: Okgi Kim
+        event: The Linguistic Society of Korea Winter Conference
+        place: Online
+        date: Dec 10
+      - year: 2022
+        title: On the syntax and semantics of ‘what’-exclamatives in Korean
+        authors: Okgi Kim
+        event: The 96th Annual Meeting of the Linguistic Society of America (LSA 96)
+        place:
+        date: Jan 6–9
+        note: Poster
+      - year: 2021
+        title: How can ‘what’-questions be interpreted as ‘why’-questions?
+        authors: Okgi Kim
+        event: Winter Young Scholar Symposium, LSK and ISLI, Kyung Hee University
+        place: Online
+        date: Dec 9–11
+      - year: 2021
+        title: There are ‘what’-exclamatives in Korean!
+        authors: Okgi Kim
+        event: The 52nd Annual Meeting of the North East Linguistic Society (NELS 52), Rutgers University
+        place: Online
+        date: Oct 29–31
+        note: Poster
+      - year: 2021
+        title: Korean has ‘what’-exclamatives!
+        authors: Okgi Kim
+        event: The 15th Arizona Linguistics Circle (ALC 15)
+        place: Online
+        date: Oct 15–17
+      - year: 2021
+        title: A construction-based approach to negative <i>wh</i>-constructions in Korean
+        authors: Okgi Kim and Jong-Bok Kim
+        event: Korean Linguistics in Crosslinguistic Context (KLCC), Cornell University
+        place: Online
+        date: Jun 4–6
+      - year: 2021
+        title: "Negative <i>wh</i>-constructions in Korean: A construction-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 29th Joint Workshop on Linguistics and Language Processing (JWLLP 29), The Hong Kong Polytechnic University
+        place: Online
+        date: Jun 4
+      - year: 2021
+        title: On the syntax of ‘why’-like ‘what’ in Korean
+        authors: Okgi Kim
+        event: The 29th Conference of the Student Organization of Linguistics in Europe (ConSOLE XXIX)
+        place: Online
+        date: Jan 26–28
+      - year: 2021
+        title: "The double life of <i>mwes-ulo</i> ‘what-with’: A reason <i>wh</i>-adverb and an instrumental <i>wh</i>-nominal"
+        authors: Okgi Kim and Seulkee Park
+        event: The 95th Annual Meeting of the Linguistic Society of America (LSA 95)
+        place: Online
+        date: Jan 7–10
+      - year: 2021
+        title: On the syntax of ‘why’-like ‘how’ in Korean
+        authors: Okgi Kim
+        event: The 95th Annual Meeting of the Linguistic Society of America (LSA 95)
+        place: Online
+        date: Jan 7–10
+        note: Poster
+      - year: 2020
+        title: On the syntax of negative <i>wh</i>-constructions in Korean
+        authors: Okgi Kim
+        event: The 34th Pacific Asia Conference on Language, Information and Computation (PACLIC 34), VNU University of Science
+        place: Online
+        date: Oct 24–26
+      - year: 2020
+        title: Korean topic-type multiple accusative constructions as vacuous reformulative appositions
+        authors: Okgi Kim
+        event: The 56th Annual Meeting of the Chicago Linguistic Society (CLS 56), The University of Chicago
+        place: Chicago, IL
+        date: Apr 30–May 2
+        note: Accepted; conference canceled (COVID-19)
+      - year: 2020
+        title: Specificational afterthoughts in English as inverted specificational pseudoclefts
+        authors: Okgi Kim
+        event: The 94th Annual Meeting of the Linguistic Society of America (LSA 94)
+        place: New Orleans, LA
+        date: Jan 2–5
+        note: Poster
+      - year: 2019
+        title: Prosodic realization of multiple accusative construction in Korean
+        authors: Dong Jin Kim, Okgi Kim, and Hanyong Park
+        event: Hanyang International Symposium on Phonetics and Cognitive Sciences of Language (HISPhonCog 2019), Hanyang University
+        place: Seoul, Korea
+        date: May 24–25
+        note: Poster
+      - year: 2019
+        title: Specificational right dislocation in Korean as remnant-VP movement
+        authors: Okgi Kim
+        event: The 11th Annual Meeting of the Illinois Language and Linguistics Society (ILLS 11), University of Illinois at Urbana–Champaign
+        place: Urbana, IL
+        date: Apr 26–28
+      - year: 2018
+        title: "English <i>how come</i> construction: A corpus-based perspective"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 15th Workshop in General Linguistics (WIGL 15), University of Wisconsin–Madison
+        place: Madison, WI
+        date: Apr 7
+      - year: 2015
+        title: Is <i>much</i> enough of a quantifier? A corpus-based perspective
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 10th Annual Purdue Linguistics Association Symposium (PLA 10), Purdue University
+        place: West Lafayette, IN
+        date: Apr 10–11
+      - year: 2014
+        title: "Right dislocation construction in English: A constraint-based approach"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 30th Northwest Linguistics Conference (NWLC 30), Simon Fraser University
+        place: Burnaby, Canada
+        date: Apr 26–27
+      - year: 2013
+        title: "<i>What with</i> absolute constructions: A corpus-based approach"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: Joint Conference of the Korean Association for Corpus Linguistics and the Linguistic Association of Korea, Jeonju University
+        place: Jeonju, Korea
+        date: May 23
+      - year: 2012
+        title: "<i>How come</i> and <i>why</i>: Similarities and differences"
+        authors: Okgi Kim and Jong-Bok Kim
+        event: The 8th International Congress on English Grammar (ICEG 8), The Hong Kong Polytechnic University
+        place: Hong Kong
+        date:
+      - year: 2011
+        title: "English <i>how come</i> construction: A double life"
+        authors: Seung-Han Lee, Okgi Kim, and Jong-Bok Kim
+        event: The 5th Arizona Linguistics Circle (ALC 5), The University of Arizona
+        place: Tucson, AZ
+        date: Oct 28–30
 
 teaching:
-    - role: Fall 2026
-      time:
-      company: Department of English Education, Gyeongkuk National University
-      details: |
-            - English Syntax
-            - English Grammar
-            - Introduction to English Linguistics (undergraduate and graduate)
-
-    - role: Spring 2025
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Understanding English Syntactic Phenomena
-            - Big Data and English Learning
-            - Contrasts between English and Korean
-
-    - role: Fall 2024
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Semantics and Pragmatics of English
-            - Contrastive Analysis of English and Korean
-
-    - role: Spring 2024
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Exploring English Syntax and Semantics
-            - Big Data and English Learning
-            - Contrasts between English and Korean
-
-    - role: Winter 2023
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Understanding English Syntactic Phenomena
-
-    - role: Winter 2023
-      time:
-      company: Department of English Language and Literature, Chung-Ang University, Seoul
-      details: |
-            - English Grammar
-
-    - role: Fall 2023
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - English Syntax
-            - English Grammar
-            - Introduction to English Linguistics
-            - Modern Grammar and Analysis of Constructions
-
-    - role: Spring 2023
-      time:
-      company: Department of English Language and Literature, Chung-Ang University, Seoul
-      details: |
-            - Studies in Contemporary Syntactic Theories (graduate)
-            - Introduction to English Syntax
-
-    - role: Spring 2023
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Big Data and English Learning
-            - History of the English Language
-
-    - role: Fall 2022
-      time:
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Introduction to English Linguistics
-            - English Semantics and Pragmatics
-
-    - role: Fall 2019 – Spring 2021
-      time:
-      company: Department of Linguistics, University of Wisconsin–Milwaukee, USA
-      details: |
-            - The Diversity of Human Language (sole instructor)
-
-    - role: Fall 2018 – Spring 2019
-      time:
-      company: Department of Linguistics, University of Wisconsin–Milwaukee, USA
-      details: |
-            - The Diversity of Human Language (discussion section instructor)
+    title: Teaching
+    institutions:
+      - name: Gyeongkuk National University
+        unit: Department of English Education
+        terms:
+          - term: Fall 2026
+            courses: [English Syntax, English Grammar, Introduction to English Linguistics, Introduction to English Linguistics (graduate)]
+      - name: Kyung Hee University
+        unit: Department of English Linguistics and Literature
+        terms:
+          - term: Spring 2025
+            courses: [Understanding English Syntactic Phenomena, Big Data and English Learning, Contrasts between English and Korean]
+          - term: Fall 2024
+            courses: [Semantics and Pragmatics of English, Contrastive Analysis of English and Korean]
+          - term: Spring 2024
+            courses: [Exploring English Syntax and Semantics, Big Data and English Learning, Contrasts between English and Korean]
+          - term: Winter 2023
+            courses: [Understanding English Syntactic Phenomena]
+          - term: Fall 2023
+            courses: [English Syntax, English Grammar, Introduction to English Linguistics, Modern Grammar and Analysis of Constructions]
+          - term: Spring 2023
+            courses: [Big Data and English Learning, History of the English Language]
+          - term: Fall 2022
+            courses: [Introduction to English Linguistics, English Semantics and Pragmatics]
+      - name: Chung-Ang University
+        unit: Department of English Language and Literature
+        terms:
+          - term: Winter 2023
+            courses: [English Grammar]
+          - term: Spring 2023
+            courses: [Introduction to English Syntax, Studies in Contemporary Syntactic Theories (graduate)]
+      - name: University of Wisconsin–Milwaukee
+        unit: Department of Linguistics
+        terms:
+          - term: Fall 2019 – Spring 2021
+            courses: [The Diversity of Human Language (sole instructor)]
+          - term: Fall 2018 – Spring 2019
+            courses: [The Diversity of Human Language (discussion section instructor)]
 
 projects:
     title: Research Projects
-    intro: >
-
-    assignments:
-      - title: "Sep 2024 – Aug 2025. Principal Investigator, [BK21] Khreative U+ 2024 SDGs Junior Researcher Program"
-        link:
-        tagline: "Implications from big data for (coordinated) multiple wh-questions in natural languages: An empirical and experimental perspective"
-
-      - title: "Oct 2024 – Present. Affiliated Member, Language Variation and Textual Categorisation (LVTC) Research Group, Spain"
+    entries:
+      - period: Oct 2024 – Present
+        role: Affiliated Member
+        program: Language Variation and Textual Categorisation (LVTC) Research Group, University of Vigo, Spain
+        title: "Team Coordinator: Prof. Javier Pérez-Guerra"
         link: https://lvtc.uvigo.es/people/okgikim
-        tagline: "Team Coordinator: Prof. Javier Pérez-Guerra (University of Vigo, Spain)"
-
-      - title: "Apr 2024 – Present. Co-investigator, [NRF] General Joint Research Program"
+      - period: Apr 2024 – Present
+        role: Co-investigator
+        program: National Research Foundation of Korea (NRF), General Joint Research Program
+        title: "Response systems in natural languages: An empirical and experimental investigation (PI: Jong-Bok Kim)"
         link:
-        tagline: "Response systems in natural languages: An empirical and experimental investigation (PI: Jong-Bok Kim)"
-
-      - title: "Oct 2023 – Sep 2024. Co-investigator, [NRF] Korea–Spain International Mobility Program"
+      - period: Sep 2024 – Aug 2025
+        role: Principal Investigator
+        program: BK21 Khreative U+ 2024 SDGs Junior Researcher Program
+        title: "Implications from big data for (coordinated) multiple <i>wh</i>-questions in natural languages: An empirical and experimental perspective"
         link:
-        tagline: "Implications from big data for the language of response in Korean, Spanish, and English (PI: Jong-Bok Kim)"
+      - period: Oct 2023 – Sep 2024
+        role: Co-investigator
+        program: NRF Korea–Spain International Mobility Program
+        title: "Implications from big data for the language of response in Korean, Spanish, and English (PI: Jong-Bok Kim)"
+        link:
 
-footer: >
-    Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+footer: "© 2026 Okgi Kim · Gyeongkuk National University"

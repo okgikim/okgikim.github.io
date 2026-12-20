@@ -1,0 +1,32 @@
+{% assign d = site.data.data %}
+<section class="section" id="publications">
+  <header class="section-head"><span class="eyebrow">Research</span><h2>{{ d.publications.title }}</h2></header>
+
+  <div class="pub-toolbar">
+    <div class="filters" role="group" aria-label="Filter by topic">
+      <button class="filter is-active" data-filter="all">All</button>
+      <button class="filter" data-filter="llm">Language Models</button>
+      <button class="filter" data-filter="syntax">Syntax &amp; Semantics</button>
+      <button class="filter" data-filter="corpus">Corpus &amp; Diachrony</button>
+      <button class="filter" data-filter="experimental">Experimental</button>
+      <button class="filter" data-filter="education">Language Education</button>
+    </div>
+    <div class="search"><i class="fas fa-search"></i><input type="search" id="pub-search" placeholder="Search titles, journals, co-authors"></div>
+  </div>
+  <p class="pub-legend"><span class="me">Bold</span> = Okgi Kim · <sup class="corr">*</sup> = corresponding author · <span id="pub-count"></span></p>
+
+  <div id="journal-list">
+    {% include pub-list.html papers=d.publications.papers numbered="yes" %}
+  </div>
+  <p class="no-results" hidden>No matching publications.</p>
+</section>
+
+<section class="section" id="proceedings">
+  <header class="section-head"><span class="eyebrow">Research</span><h2>{{ d.proceedings.title }}</h2></header>
+  {% include pub-list.html papers=d.proceedings.papers numbered="yes" %}
+</section>
+
+<section class="section" id="dissertation">
+  <header class="section-head"><span class="eyebrow">Research</span><h2>{{ d.dissertation.title }}</h2></header>
+  {% include pub-list.html papers=d.dissertation.papers %}
+</section>
