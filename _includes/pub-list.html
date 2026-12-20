@@ -16,7 +16,7 @@
         <div class="pub-body">
           <div class="pub-title">{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
           <div class="pub-authors">{{ p.authors | replace: me, me_html | replace: "*", '<sup class="corr" title="Corresponding author">*</sup>' }}</div>
-          <div class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %} <span class="pub-details">{{ p.details }}</span>{% endif %}{% if p.index %}{% assign ixs = p.index | split: " " %}<span class="ix-group">{% for x in ixs %}<span class="ix ix-{{ x | downcase | remove: '&' }}">{{ x }}</span>{% endfor %}</span>{% endif %}</div>
+          <div class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %} <span class="pub-details">{{ p.details }}</span>{% endif %}{% if p.index %}{% assign ixs = p.index | split: " " %} <span class="ix-group">{% for x in ixs %}<span class="ix ix-{{ x | downcase | remove: '&' }}">{{ x }}</span> {% endfor %}</span>{% endif %}</div>
           {% if p.note or p.link %}
           <div class="pub-tags">
             {% if p.note %}<span class="tag tag-note">{{ p.note }}</span>{% endif %}

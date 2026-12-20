@@ -171,10 +171,19 @@ em,i{font-style:italic}
 }
 
 /* ---------- journal index badges ---------- */
-.ix-group{display:inline-flex;gap:4px;margin-left:8px;vertical-align:1px}
-.ix{display:inline-block;font:700 9.5px/1 var(--sans);letter-spacing:.7px;padding:3px 6px 3px;border-radius:4px;border:1px solid transparent;text-transform:uppercase}
-.ix-kci{color:#2c6a5c;background:#ecf6f2;border-color:#cde6dc}
-.ix-ssci{color:#fff;background:var(--navy-3)}
-.ix-ahci{color:#fff;background:var(--accent)}
-.ix-sci,.ix-scie{color:#fff;background:#3f7d4e}
-.ix-scopus{color:#a5521c;background:#fdf1e7;border-color:#f2d2b8}
+.ix-group{display:inline-flex;flex-wrap:wrap;gap:5px;margin-left:9px;vertical-align:1px}
+.ix{display:inline-flex;align-items:center;height:19px;padding:0 7px 0 0;border-radius:5px;overflow:hidden;
+    font:700 10px/1 var(--sans);letter-spacing:.6px;text-transform:uppercase;font-style:normal;
+    border:1px solid;box-shadow:0 1px 2px rgba(20,35,59,.10)}
+.ix:before{font-family:"Font Awesome 5 Free";font-weight:900;font-size:9px;display:inline-flex;align-items:center;justify-content:center;
+    align-self:stretch;width:19px;margin-right:6px;color:#fff}
+.ix-ssci{color:#1f3f6e;background:#e9f0fa;border-color:#c9d8ee}
+.ix-ssci:before{content:"\f0ac";background:#1f3f6e}
+.ix-ahci{color:#7a5516;background:#faf1df;border-color:#ead5a8}
+.ix-ahci:before{content:"\f02d";background:#a87a26}
+.ix-kci{color:#22594c;background:#e8f4ef;border-color:#c5e1d6}
+.ix-kci:before{content:"\f0a3";background:#2c6a5c}
+.ix-sci,.ix-scie{color:#2f6a3d;background:#eaf5ec;border-color:#c8e3cd}
+.ix-sci:before,.ix-scie:before{content:"\f058";background:#3f7d4e}
+.ix-scopus{color:#9a4715;background:#fdf0e5;border-color:#f2d2b8}
+.ix-scopus:before{content:"\f005";background:#c25b1d}
