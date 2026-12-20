@@ -332,6 +332,21 @@ dissertation:
         details:
         link: https://ling.auf.net/lingbuzz/006743
 
+invited_talks:
+    title: Invited Talks
+    talks:
+      - year: 2026
+        title: "<i>The</i> or <i>a</i>? What language models tell us about English article errors"
+        event: Special Lecture, Department of English Language and Literature, Hanbat National University
+        place: Daejeon, Korea
+        date:
+      - year: 2026
+        title: "Refining research proposals: Building detailed implementation plans aligned with funding program goals"
+        event: Special Lecture, College of Humanities, Pusan National University
+        place: Busan, Korea
+        date: Jul 10
+        note: In Korean
+
 presentations:
     title: Presentations
     show_first: 10   # number of talks shown before "Show all"
