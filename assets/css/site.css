@@ -187,3 +187,19 @@ em,i{font-style:italic}
 .ix-sci:before,.ix-scie:before{content:"\f02d";background:#3f7d4e}
 .ix-scopus{color:#9a4715;background:#fdf0e5;border-color:#f2d2b8}
 .ix-scopus:before{content:"\f02d";background:#c25b1d}
+
+/* journal-article breakdown by index */
+.stats{grid-template-columns:1.9fr 1fr 1fr 1fr}
+.stat-journal{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center}
+.stat-journal .stat-num,.stat-journal .stat-label{grid-column:1}
+.stat-break{grid-column:2;grid-row:1 / span 2;list-style:none;margin:0;padding:0 0 0 20px;border-left:1px dashed var(--line);display:flex;flex-direction:column;gap:6px}
+.stat-break li{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
+.stat-break b{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--navy);line-height:1}
+@media (max-width: 900px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat-journal{grid-column:1 / -1}
+}
+@media (max-width: 600px){
+  .stats .stat:not(.stat-journal){padding:14px 12px}
+  .stats .stat:not(.stat-journal) .stat-num{font-size:28px}
+}
