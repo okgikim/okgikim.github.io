@@ -11,11 +11,12 @@
   {% endif %}
 
   <div class="stats">
-    {% assign ixstr = site.data.data.publications.papers | map: "index" | join: "|" | replace: "SSCI A&HCI", "INTL" | replace: "A&HCI", "INTL" | replace: "SSCI", "INTL" | replace: "SCIE", "INTL" | append: "|END" %}
+    {% assign pubs = site.data.data.publications.papers | where_exp: "p", "p.year != 'Under review'" %}
+    {% assign ixstr = pubs | map: "index" | join: "|" | replace: "SSCI A&HCI", "INTL" | replace: "A&HCI", "INTL" | replace: "SSCI", "INTL" | replace: "SCIE", "INTL" | append: "|END" %}
     {% assign n_intl = ixstr | split: "INTL" | size | minus: 1 %}
     {% assign n_scopus = ixstr | split: "SCOPUS" | size | minus: 1 %}
     {% assign n_kci = ixstr | split: "KCI" | size | minus: 1 %}
-    <div class="stat stat-journal"><span class="stat-num">{{ site.data.data.publications.papers | size }}</span><span class="stat-label">Journal articles</span>
+    <div class="stat stat-journal"><span class="stat-num">{{ pubs | size }}</span><span class="stat-label">Journal articles</span>
       <ul class="stat-break">
         <li><span class="ix ix-ssci">SSCI / A&amp;HCI</span><b>{{ n_intl }}</b></li>
         <li><span class="ix ix-scopus">SCOPUS</span><b>{{ n_scopus }}</b></li>
