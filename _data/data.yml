@@ -40,7 +40,7 @@ publications:
     title: Journal Articles
     papers:
       - year: Accepted
-        title: Licensing what-as-why questions in Korean: A corpus and LLM study
+        title: "Licensing what-as-why questions in Korean: A corpus and LLM study"
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studia Linguistica
         index: A&HCI
