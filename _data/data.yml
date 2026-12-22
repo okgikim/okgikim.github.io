@@ -39,13 +39,13 @@ education:
 publications:
     title: Journal Articles
     papers:
-      - year: Under review
-        title: Manuscript under review
+      - year: Accepted
+        title: Licensing what-as-why questions in Korean: A corpus and LLM study
         authors: Okgi Kim and Jong-Bok Kim
         venue: Studia Linguistica
         index: A&HCI
         details:
-        note: Conditionally accepted
+        note: 
         topics: syntax
         link:
         
