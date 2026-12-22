@@ -39,16 +39,6 @@ education:
 publications:
     title: Journal Articles
     papers:
-      - year: 2027
-        title: "Licensing what-as-why questions in Korean: A corpus and LLM study"
-        authors: Okgi Kim and Jong-Bok Kim
-        venue: Studia Linguistica
-        index: A&HCI
-        details:
-        note: Accepted
-        topics: syntax
-        link:
-        
       - year: Under review
         title: Manuscript under review
         authors: Okgi Kim
@@ -58,7 +48,17 @@ publications:
         note: 
         topics: syntax
         link:
-        
+    
+      - year: 2027
+        title: "Licensing what-as-why questions in Korean: A corpus and LLM study"
+        authors: Okgi Kim and Jong-Bok Kim
+        venue: Studia Linguistica
+        index: A&HCI
+        details:
+        note: Accepted
+        topics: syntax
+        link:
+                
       - year: 2026
         title: "Beyond negation: How large language models interpret the Korean discourse marker <i>ani</i>"
         authors: Okgi Kim
