@@ -93,7 +93,7 @@ publications:
         index: KCI
         details: 62(3)
         topics: llm corpus
-        link:
+        link: https://www.researchgate.net/publication/420123698_Distributional_Patterns_and_Language_Model_Preferences_in_the_Have_Yet_To_Construction
 
       - year: 2026
         title: "English article use in large language models: Revisiting the Fluctuation Hypothesis"
