@@ -111,7 +111,7 @@ publications:
         index: KCI
         details: 30(3)
         topics: llm
-        link:
+        link: https://www.researchgate.net/publication/420137745_How_Masked_Language_Models_Represent_a_Rare_Construction_The_Case_of_Alternative_Embedded_Passives
 
       - year: 2026
         title: Parallelism effects on Korean right peripheral ellipsis in large language models
