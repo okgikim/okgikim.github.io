@@ -84,7 +84,7 @@ publications:
         index: KCI
         details: 34(4)
         topics: llm corpus
-        link:
+        link: https://www.researchgate.net/publication/420122758_Diachronic_Knowledge_in_Large_Language_Models_The_Case_of_the_English_How_Dare_Construction
 
       - year: 2026
         title: Distributional patterns and language model preferences in the <i>have yet to</i> construction
@@ -102,7 +102,7 @@ publications:
         index: SCOPUS
         details: 51(4)
         topics: llm
-        link:
+        link: https://www.researchgate.net/publication/420123819_English_Article_Use_in_Large_Language_Models_Revisiting_the_Fluctuation_Hypothesis
 
       - year: 2026
         title: "How masked language models represent a rare construction: The case of alternative embedded passives"
