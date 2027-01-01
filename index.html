@@ -1,9 +1,56 @@
 ---
 layout: default
 ---
-{% include section-about.html %}
-{% include section-publications.html %}
-{% include section-invited.html %}
-{% include section-presentations.html %}
-{% include section-teaching.html %}
-{% include section-projects.html %}
+{% assign d = site.data.data %}{% assign s = d.sidebar %}{% assign h = site.data.home %}
+{% assign nj = 0 %}{% assign ni = 0 %}{% assign ns = 0 %}{% assign nk = 0 %}{% assign y0 = 9999 %}{% assign y1 = 0 %}
+{% for p in d.publications.papers %}{% assign y = p.year | plus: 0 %}{% if y > 0 %}{% assign nj = nj | plus: 1 %}{% if y < y0 %}{% assign y0 = y %}{% endif %}{% if y > y1 %}{% assign y1 = y %}{% endif %}{% if p.index contains "SSCI" or p.index contains "A&HCI" or p.index contains "SCIE" %}{% assign ni = ni | plus: 1 %}{% endif %}{% if p.index contains "SCOPUS" %}{% assign ns = ns | plus: 1 %}{% endif %}{% if p.index contains "KCI" %}{% assign nk = nk | plus: 1 %}{% endif %}{% endif %}{% endfor %}
+<a class="skip" href="#about">Skip to content</a>
+<header class="top"><a class="me" href="#top">{{ s.name }}</a><nav aria-label="Sections"><a href="#about">About</a><a href="#research">Research</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><button type="button" id="find" aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg>Search</button></header>
+
+<section class="hero" id="top">
+  <div class="stage"><canvas id="nacre" role="img" aria-label="A linguist writing at a desk, set in mother-of-pearl pieces, between two sentence trees: Linguists study language, and the same sentence in Korean"></canvas><p class="flat" aria-hidden="true">linguistics</p></div>
+  <div class="intro">
+    <div><h1>{{ s.name }} <span lang="ko">{{ s.korean_name }}</span></h1><p>{{ s.tagline }}, {{ s.affiliation }}<br>{{ s.institution }}</p></div>
+    <div class="go"><p>{{ h.intro }}</p><div><a class="btn" href="#research">See the research</a><a class="btn line" href="{{ s.CV }}" target="_blank" rel="noopener">Curriculum vitae</a><button type="button" id="pause" aria-pressed="false" aria-label="Pause motion"><svg viewBox="0 0 20 20" width="18" height="18"><path class="pa" d="M5 3h4v14H5zM11 3h4v14h-4z"/><path class="pl" d="M5 3l12 7-12 7z"/></svg></button></div></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <figure><img src="{{ site.baseurl }}/assets/images/{{ s.avatar }}" width="412" height="409" alt="Portrait of {{ s.name }}"></figure>
+  <div class="txt"><h2>About</h2>{{ d.about.summary | markdownify }}<ul class="edu">{% for e in d.education %}<li><b>{{ e.degree }}</b> {{ e.university }}, {{ e.time }}</li>{% endfor %}</ul></div>
+  <dl class="fig">
+    <div><dt>Journal articles</dt><dd>{{ nj }}</dd><dd class="br"><span><b>{{ ni }}</b> SSCI / A&amp;HCI</span><span><b>{{ ns }}</b> SCOPUS</span><span><b>{{ nk }}</b> KCI</span></dd></div>
+    <div><dt>Proceedings papers</dt><dd>{{ d.proceedings.papers | size }}</dd></div><div><dt>Presentations</dt><dd>{{ d.presentations.talks | size }}</dd></div><div><dt>Research projects</dt><dd>{{ d.projects.entries | size }}</dd></div>
+  </dl>
+</section>
+
+<section class="band" id="research">
+  <h2>Research, {{ y0 }} to {{ y1 }}</h2>
+  <p class="lead">Each piece is one paper. Solid pieces are journal articles and outlined pieces are proceedings papers. Choose a piece to go to its entry.</p>
+  <div class="chartbox"><div class="chart">{% for y in (y0..y1) %}{% assign yy = y | modulo: 100 %}<div class="col"><div class="st">{% for p in d.publications.papers %}{% if p.year == y %}{% assign id = forloop.rindex | prepend: "p" %}{% include home-tile.html p=p id=id kind="jr" %}{% endif %}{% endfor %}{% for p in d.proceedings.papers %}{% if p.year == y %}{% assign id = forloop.rindex | prepend: "c" %}{% include home-tile.html p=p id=id kind="pr" %}{% endif %}{% endfor %}</div><span>’{% if yy < 10 %}0{% endif %}{{ yy }}</span></div>
+{% endfor %}</div><div id="card" hidden></div></div>
+  <div class="tools"><div class="chips" role="group" aria-label="Filter by topic" id="filters"><button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>{% for t in h.topics %}<button type="button" id="f-{{ t.key }}" data-f="{{ t.key }}" aria-pressed="false"><i style="background:var(--{{ t.key }})"></i>{{ t.label }}</button>{% endfor %}</div><input id="q" type="search" placeholder="Title, journal or co-author" aria-label="Search publications"></div>
+  <div class="head"><h3 class="sub">Journal articles</h3><p><span id="count"></span> <sup>*</sup> Corresponding author</p></div>
+  <div id="list">{% include home-pubs.html papers=d.publications.papers id="p" %}</div><p id="none" hidden>No article matches. Clear the search or choose another topic.</p>
+  <div class="head"><h3 class="sub">Conference proceedings</h3></div>{% include home-pubs.html papers=d.proceedings.papers id="c" %}
+  <div class="head"><h3 class="sub">Doctoral dissertation</h3></div>{% include home-pubs.html papers=d.dissertation.papers id="d" plain=true %}
+</section>
+
+<section class="world" id="talks"><div class="band">
+  <div class="globe"><h2 id="tk">Talks</h2><canvas id="globe" role="img" aria-label="Globe marking the cities where talks were given. The same cities are listed as buttons below."></canvas><div class="chips small" role="group" aria-label="Filter talks by place" id="cities"></div></div>
+  <div class="tl"><div id="inv"><h3 class="sub">Invited talks</h3>{% include home-talks.html talks=d.invited_talks.talks id="i" %}</div><div id="pres" data-first="{{ d.presentations.show_first | default: 10 }}"><h3 class="sub">Presentations</h3>{% include home-talks.html talks=d.presentations.talks id="t" %}</div><button type="button" class="btn line" id="more"></button></div>
+</div></section>
+
+<section class="band" id="teaching"><h2>Teaching</h2><div class="inst">{% for i in d.teaching.institutions %}<article><h3>{{ i.name }}</h3><p class="m">{{ i.unit }}</p><dl>{% for t in i.terms %}<div><dt>{{ t.term }}</dt><dd>{{ t.courses | join: "<br>" }}</dd></div>{% endfor %}</dl></article>
+{% endfor %}</div></section>
+<section class="band" id="projects"><h2>Research projects</h2><div class="pj">{% for p in d.projects.entries %}<article><div>{% if p.link %}<h3><a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.program }}</a></h3><p>{{ p.title }}</p>{% else %}<h3>{{ p.title }}</h3><p>{{ p.program }}</p>{% endif %}</div><p class="role">{{ p.role }}</p><div class="span"><i></i><span>{{ p.period }}</span></div></article>
+{% endfor %}</div></section>
+
+<footer class="band" id="contact"><h2>Contact</h2>
+  <p class="mail"><a href="mailto:{{ s.email }}">{{ s.email }}</a><button type="button" class="btn" id="copy">Copy address</button></p>
+  <nav aria-label="Profiles"><a href="{{ s.CV }}" target="_blank" rel="noopener">Curriculum vitae</a><a href="{{ s.GoogleScholar }}" target="_blank" rel="noopener">Google Scholar</a><a href="{{ s.ResearchGate }}" target="_blank" rel="noopener">ResearchGate</a><a href="https://orcid.org/{{ s.ORCiD }}" target="_blank" rel="noopener">ORCID {{ s.ORCiD }}</a></nav>
+  <p class="m">{{ d.footer }}</p>
+</footer>
+
+<dialog id="dlg" aria-label="Search this site"><form method="dialog"><input id="sq" type="search" placeholder="Search papers, talks, courses, projects" aria-label="Search this site" autocomplete="off"><button id="dx" class="btn line">Close</button></form><div id="sr"></div></dialog>
+<script type="application/json" id="geo">{{ h.cities | jsonify }}</script>

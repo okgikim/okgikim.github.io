@@ -1,17 +1,24 @@
----
----
-<!DOCTYPE html>
+{% assign s = site.data.data.sidebar %}{% capture v %}?v={{ site.time | date: '%s' }}{% endcapture %}{% assign base = site.baseurl | append: "/assets/home" %}<!DOCTYPE html>
 <html lang="en">
-{% include site-head.html %}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ s.name }} | {{ s.tagline }}</title>
+  <meta name="description" content="{{ s.name }} ({{ s.korean_name }}), {{ s.tagline }}, {{ s.affiliation }}, {{ s.institution }}. {{ site.data.home.intro | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ s.name }} | {{ s.tagline }}">
+  <meta property="og:description" content="{{ s.affiliation }}, {{ s.institution }}">
+  <meta property="og:image" content="https://{{ s.website }}/assets/images/{{ s.avatar }}">
+  <link rel="icon" href="{{ site.baseurl }}/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Unbounded:wght@300;400;700&display=swap">
+  <link rel="stylesheet" href="{{ base }}/home.css{{ v }}">
+</head>
 <body>
-  <div class="page">
-    {% include site-sidebar.html %}
-    <main class="content" id="top">
-      {{ content }}
-      <footer class="site-footer">{{ site.data.data.footer }}</footer>
-    </main>
-  </div>
-  <script src="{{ site.baseurl }}/assets/js/site.js"></script>
-  {% if site.analytics %}{% include analytics.html %}{% endif %}
+{{ content }}
+<script src="{{ base }}/scene.js{{ v }}"></script>
+<script src="{{ base }}/globe.js{{ v }}"></script>
+<script src="{{ base }}/home.js{{ v }}"></script>
 </body>
 </html>

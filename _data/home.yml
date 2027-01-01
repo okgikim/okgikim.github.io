@@ -1,0 +1,46 @@
+# =====================================================================
+#  Homepage extras. Publications, talks, teaching and projects are
+#  still edited in data.yml. This file is rarely needed.
+# =====================================================================
+
+# The sentence beside your name on the first screen
+intro: "Syntax, semantics and pragmatics of English and Korean, and how large language models represent grammatical and discourse knowledge."
+
+# Topic buttons and colors (the keys are the "topics" used in data.yml)
+topics:
+  - {key: llm, label: Language models}
+  - {key: syntax, label: Syntax and semantics}
+  - {key: corpus, label: Corpus and diachrony}
+  - {key: experimental, label: Experimental}
+  - {key: education, label: Language education}
+
+# Cities on the globe: name exactly as written under "place" in data.yml,
+# then [latitude, longitude]. South and west are negative.
+# A place that is not listed here still appears in the talk list and buttons.
+cities:
+  "Seoul, Korea": [37.57, 126.98]
+  "Daejeon, Korea": [36.35, 127.38]
+  "Busan, Korea": [35.18, 129.08]
+  "Daegu, Korea": [35.87, 128.60]
+  "Gwangju, Korea": [35.16, 126.85]
+  "Jeonju, Korea": [35.82, 127.15]
+  "Andong, Korea": [36.57, 128.73]
+  "Incheon, Korea": [37.46, 126.71]
+  "Jeju, Korea": [33.50, 126.53]
+  "Frankfurt, Germany": [50.11, 8.68]
+  "Osnabrück, Germany": [52.28, 8.05]
+  "Bordeaux, France": [44.84, -0.58]
+  "Alicante, Spain": [38.35, -0.48]
+  "Vigo, Spain": [42.24, -8.72]
+  "Hong Kong": [22.32, 114.17]
+  "Kyoto, Japan": [35.01, 135.77]
+  "Tokyo, Japan": [35.68, 139.69]
+  "Madison, WI": [43.07, -89.40]
+  "Urbana, IL": [40.11, -88.21]
+  "Chicago, IL": [41.88, -87.63]
+  "West Lafayette, IN": [40.43, -86.91]
+  "Los Angeles, CA": [34.05, -118.24]
+  "Tucson, AZ": [32.22, -110.97]
+  "Salt Lake City, UT": [40.76, -111.89]
+  "New Orleans, LA": [29.95, -90.07]
+  "Burnaby, Canada": [49.25, -122.98]

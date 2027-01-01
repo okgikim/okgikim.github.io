@@ -1,0 +1,5 @@
+{% assign me = site.data.data.sidebar.name %}{% assign me_b = "<b>" | append: me | append: "</b>" %}{% assign k = 0 %}{% assign groups = include.talks | group_by: "year" %}
+{% for g in groups %}<div class="yr"><h3>{{ g.name }}</h3><ol>
+{% for t in g.items %}{% assign k = k | plus: 1 %}{% assign pl = t.place %}{% if t.note contains "canceled" %}{% assign pl = "" %}{% endif %}<li id="{{ include.id }}{{ k }}" data-p="{{ pl | escape }}"><h4>{{ t.title }}</h4>{% if t.authors %}<p>{{ t.authors | replace: me, me_b }}</p>{% endif %}<p class="m">{{ t.event }}{% if t.place %} · {{ t.place }}{% endif %}{% if t.date %} · {{ t.date }}{% endif %}{% if t.note %} <span class="note">{{ t.note }}</span>{% endif %}</p></li>
+{% endfor %}</ol></div>
+{% endfor %}

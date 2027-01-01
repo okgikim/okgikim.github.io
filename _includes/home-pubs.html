@@ -1,0 +1,5 @@
+{% assign me = site.data.data.sidebar.name %}{% assign me_b = "<b>" | append: me | append: "</b>" %}{% assign n = include.papers | size | plus: 1 %}{% assign groups = include.papers | group_by: "year" %}
+{% for g in groups %}<div class="yr"><h3>{{ g.name }}</h3><ol>
+{% for p in g.items %}{% assign n = n | minus: 1 %}<li id="{{ include.id }}{{ n }}" data-t="{{ p.topics }}"><span class="n">{% unless include.plain %}{{ n }}{% endunless %}</span><div><h4>{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4><p>{{ p.authors | replace: me, me_b | replace: "*", '<sup title="Corresponding author">*</sup>' }}</p><p class="m"><i>{{ p.venue }}</i>{% if p.details %} {{ p.details }}{% endif %}{% if p.note %} <span class="note">{{ p.note }}</span>{% endif %}</p></div><span class="ix">{{ p.index | replace: " ", ", " | replace: "&", "&amp;" }}</span></li>
+{% endfor %}</ol></div>
+{% endfor %}

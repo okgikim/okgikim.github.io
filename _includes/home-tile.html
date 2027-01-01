@@ -1,0 +1,1 @@
+{% assign ts = include.p.topics | split: " " %}<a class="tile {{ include.kind }}" href="#{{ include.id }}" data-t="{{ include.p.topics }}" style="--a:var(--{{ ts.first | default: 'proc' }});--b:var(--{{ ts.last | default: 'proc' }})" aria-label="{{ include.p.year }}: {{ include.p.title | strip_html | escape }}. {{ include.p.venue | strip_html | escape }}"></a>
